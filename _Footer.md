@@ -1,0 +1,1 @@
+<img src="https://s3-eu-west-1.amazonaws.com/esaude/images/mozambican-emblem.png" height="20px"/> eSaude OpenMRS Distro <img src="https://s3-eu-west-1.amazonaws.com/esaude/images/mozambican-flag.png" height="18px"/>
